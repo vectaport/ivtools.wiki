@@ -14,3 +14,4 @@ Later in high school, as something extra to do during trigonometry class, we got
 
 <sup>A1</sup> <sub>In third grade my Dad made an effort to explain a few things to me he thought would be of interest from his work.  After dinner he took the time to draw explanatory diagrams for three things I remember:  how an airplane wing creates lift, the use of base-16 or hexadecimal numbers in designing and debugging computers, and how Venn diagrams are used to illustrate set unions and intersections. I wasn't that fascinated in aerospace.  I though knowing about hexadecimal numbers was cool.  But it was the Venn diagrams that sent me to the school library to check out every book on it I could find, which was only one.  So I augmented reading that book with reading every book on Greek, Roman, and Norse mythology I could check out as well.  This was before the internet kids.</sub>
 
+Prev: [[Home]] Next: [[Before ivtools]]
