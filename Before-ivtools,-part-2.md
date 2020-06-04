@@ -15,3 +15,5 @@ I wanted to work in this new industry, and interviewed for a job at Gordon Bell'
 <sup>C2</sup> <sub>Hoare, C. A. R. (1978). "Communicating sequential processes". Communications of the ACM. 21 (8): 666–677. https://doi.org/10.1145/359576.359585</sub>
 
 <sup>C3</sup> <sub>Deadlock can occur when two processors need to both grab the same two resources to complete a task.  If the first processor grabs the first resource at the same time the second processor grabs the second resource, then each processor is blocked from getting a hold of the other resource it needs, and they each wait forever doing nothing.  Similar to a Dr. Seuss story where a Sneech with a star on his belly runs into a Sneech without a star on a one-lane road, and neither will move aside to let the other proceed.</sub>
+
+Prev: [[Before ivtools]] Next: [[Before ivtools, part 3]]
