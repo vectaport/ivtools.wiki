@@ -24,6 +24,6 @@ I got images added to idraw and made them as scalable, stretchable, and rotatabl
 
 <sup>E6</sup> <sub>The X11 Window system was created at MIT.  I remember wandering the halls of MIT and staring into the Project Athena lab where X11 was hatched, studying the posters that claimed in the future we would all be using networks to run computers and their displays.</sub>
 
-<sup>E7</sup> <sub></sub>
+<sup>E7</sup> <sub>Levitt T.S., Johnston S.E., Barclay S., Dye J.W.; Progress Toward An Image Understanding Application Development Environment. Image Understanding Workshop, Proceedings of a Workshop Held at Pittsburgh Pennsylvania; Sep. 1990; Defense Advanced Research Projects Agency, Information Science and Technology Office; p. 115-130.</sub>
 
 <sup>E8</sup> <sub>When I left Booz-Allen I had to surrender my corporate American Express card.  A year later this card somehow got used to buy a suit of clothes at a mall in McLean Virginia, and the bill got sent to me.  When I explained to American Express that I was no longer in possession of the card they cancelled the debt.</sub>
