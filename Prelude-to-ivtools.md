@@ -6,10 +6,14 @@ But when I finally went back in the office instead of showing views of the World
 
 When we got back to our apartment we saw that my brother had searched through all of our stuff and found our battery powered radio. His story was he had almost gone up the pyramid shaped Transamerica building before the earthquake, but changed his mind, and had gone to Fisherman's Wharf where he was standing outside of Pier 39 when it hit. He said the pier was immediately evacuated by a horde of Japanese tourists who seemed quite familiar with what to expect from an earthquake.
 
-After 3 days without electricity (we finally discovered that the hot water heater still worked), life returned to normal, except the earthquake had damaged the really convenient offramp of 101 that made an easy connection to the one-way streets to the Marina.  Eventually car-pooling would be required as the trip lengthened from 45 minutes to well over an hour.  But work returned to normal, and Tod arranged for me to join a new research project, prototyping an Image Understanding Environment, a collaborative DARPA<sup>E3</sup> project 
+After 3 days without electricity (we finally discovered that the hot water heater still worked), life returned to normal, except the earthquake had damaged the really convenient offramp of 101 that made an easy connection to the one-way streets to the Marina.  Eventually car-pooling would be required as the trip lengthened from 45 minutes to well over an hour.  But work returned to normal, and Tod arranged for me to join a new research project, prototyping an Image Understanding Environment, a collaborative industry/academic DARPA<sup>E3</sup> project. Tod had connections at the nearby Stanford University, and said I should look into this new open-source (called free software back then) graphical user interface package called InterViews, developed by Professor Mark Linton and his grad students.
+
+The idea was to customize the drawing editor that came with InterViews, called idraw, to support images as a first class object.<sup>E4<sup>
 
 <sup>E1</sup> <sub>The name of the company back in Minneapolis was Triple Vision.  The other two "founders" of that company were Rich Fundakowski, the President, and Bob Fitch, the CFO (both electrical engineers).  Technically I was the secretary (of the board).  After I left I was replaced with Rob Graber, another computer scientist, also a bass player in the pop punk band Arcwelder.</sub>
 
 <sup>E2</sup> <sub>Notice I didn't say "the 101".  This is story happened in Northern California, not Southern California</sub>
 
 <sup>E3</sup> <sub>Defense Advanced Research Projects Agency, formerly known as ARPA, creator of the ARPANET, which became the Internet</sub>
+
+<sup>E4</sup> <sub>At release 2.6 of InterViews idraw did not yet support images as an object available within the drawing editor</sub>
