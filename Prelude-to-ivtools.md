@@ -12,6 +12,8 @@ The idea was to customize the drawing editor that came with InterViews, called i
 
 I got images added to idraw and made them as scalable, stretchable, and rotatable as regular rectangle objects. We published a paper on our efforts at the corresponding DARPA conference<sup>E7</sup>, and for the next few years I worked to get our modified version of InterViews (called uitools) used throughout the company.  Along the way, when ADS got sold to the somewhat notorious Booz-Allen, I left the company and became a consultant back to it.<sup>E8</sub>  
 
+Prev:  [[Before ivtools, part 3]]  Next: [[Intro to ivtools]]
+
 <sup>E1</sup> <sub>The name of the company back in Minneapolis was Triple Vision.  The other two "founders" of that company were Rich Fundakowski, the President, and Bob Fitch, the CFO (both electrical engineers).  Technically I was the secretary (of the board).  After I left I was replaced with Rob Graber, another computer scientist, also a bass player in the pop punk band Arcwelder.</sub>
 
 <sup>E2</sup> <sub>Notice I didn't say "the 101".  This story happened in Northern California, not Southern California</sub>
