@@ -14,7 +14,7 @@ I got images added to idraw and made them as scalable, stretchable, and rotatabl
 
 <sup>E1</sup> <sub>The name of the company back in Minneapolis was Triple Vision.  The other two "founders" of that company were Rich Fundakowski, the President, and Bob Fitch, the CFO (both electrical engineers).  Technically I was the secretary (of the board).  After I left I was replaced with Rob Graber, another computer scientist, also a bass player in the pop punk band Arcwelder.</sub>
 
-<sup>E2</sup> <sub>Notice I didn't say "the 101".  This is story happened in Northern California, not Southern California</sub>
+<sup>E2</sup> <sub>Notice I didn't say "the 101".  This story happened in Northern California, not Southern California</sub>
 
 <sup>E3</sup> <sub>Defense Advanced Research Projects Agency, formerly known as ARPA, creator of the ARPANET, which became the Internet</sub>
 
