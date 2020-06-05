@@ -10,10 +10,11 @@ Working at an MIT facility gave me login privileges to their time-sharing networ
 
 I wanted to work in this new industry, and interviewed for a job at Gordon Bell's Encore Computing, one of the first MIMD machines (multiple instruction multiple data).  I failed in the interview because I wasn't that up to speed on C programming or the concept of deadlock<sup>C3</sup>. I took all this interest and ambition and decided I needed to go back to school, and got accepted into graduate school at the University of North Carolina.  I think they thought my exposure to MIT must have rubbed off some technical brilliance on me, because their acceptance letter said something about special skills.  However Laura got into medical school at the same time, which had been her ambition far longer than my ambition to be an academic, so I dropped out of grad school before ever starting, and we packed up and headed back to Minnesota.
 
+Prev: [[Before ivtools]] Next: [[Before ivtools, part 3]]
+
 <sup>C1</sup> <sub>Fant, K.M. A critical review of the notion of algorithm in computer science. CSC '93: Proceedings of the 1993 ACM conference on Computer science; Feb. 1993; Indianapolis, IN, Association for Computing Machinery, New York NY; 1993. p. 1-6. https://doi.org/10.1145/170791.170794</sub>
 
 <sup>C2</sup> <sub>Hoare, C. A. R. (1978). "Communicating sequential processes". Communications of the ACM. 21 (8): 666–677. https://doi.org/10.1145/359576.359585</sub>
 
 <sup>C3</sup> <sub>Deadlock can occur when two processors need to both grab the same two resources to complete a task.  If the first processor grabs the first resource at the same time the second processor grabs the second resource, then each processor is blocked from getting a hold of the other resource it needs, and they each wait forever doing nothing.  Similar to a Dr. Seuss story where a Sneech with a star on his belly runs into a Sneech without a star on a one-lane road, and neither will move aside to let the other proceed.</sub>
 
-Prev: [[Before ivtools]] Next: [[Before ivtools, part 3]]
