@@ -12,6 +12,7 @@ But most of my young life revolved around school, of which only a few stories ar
 
 Later in high school, as something extra to do during trigonometry class, we got access to a teletype machine that was hooked up via acoustic modem to a time-share machine (not sure whether it was Univac or CDC, or maybe even a Honeywell machine). I remember the mental breakthrough as I was struggling to figure out how to do some calculation repeatedly in BASIC when the guy sitting behind me who was a year older whispered to me about the concept of a for loop.  I was thrilled by the whole concept, but also recognized that it did nothing to impress the girls, so instead of becoming a nerd like Bill Gates in high school I dropped the burgeoning interest.  Plus it was also what my Dad did for a living, and I wanted to be my own person.  It was the 1970's.
 
+Prev: [[Home]] Next: [[Before ivtools]]
+
 <sup>A1</sup> <sub>In third grade my Dad made an effort to explain a few things to me he thought would be of interest from his work.  After dinner he took the time to draw explanatory diagrams for three things I remember:  how an airplane wing creates lift, the use of base-16 or hexadecimal numbers in designing and debugging computers, and how Venn diagrams are used to illustrate set unions and intersections. I wasn't that fascinated in aerospace.  I though knowing about hexadecimal numbers was cool.  But it was the Venn diagrams that sent me to the school library to check out every book on it I could find, which was only one.  So I augmented reading that book with reading every book on Greek, Roman, and Norse mythology I could check out as well.  This was before the internet kids.</sub>
 
-Prev: [[Home]] Next: [[Before ivtools]]
