@@ -12,6 +12,8 @@ The idea was to customize the drawing editor that came with InterViews, called i
 
 I got images added to idraw and made them as scalable, stretchable, and rotatable as regular rectangle objects. We published a paper on our efforts at the corresponding DARPA conference<sup>E7</sup>, and for the next few years I worked to get our modified version of InterViews (called uitools) used throughout the company.  Along the way, when ADS got sold to the somewhat notorious Booz-Allen, I left the company and became a consultant back to it.<sup>E8</sub>  
 
+At the same time, Mark Linton's team at Stanford came out with a revised version of InterViews that added image support to idraw.  In fact idraw had been completely rewritten on top of Unidraw, a C++ framework for graphical editors that was the thesis work of John Vlissides.<sup>E9</sup>
+
 Prev:  [[Before ivtools, part 3]]  Next: [[Intro to ivtools]]
 
 <sup>E1</sup> <sub>The name of the company back in Minneapolis was Triple Vision.  The other two "founders" of that company were Rich Fundakowski, the President, and Bob Fitch, the CFO (both electrical engineers).  Technically I was the secretary (of the board).  After I left I was replaced with Rob Graber, another computer scientist, also a bass player in the pop punk band Arcwelder.</sub>
@@ -29,3 +31,5 @@ Prev:  [[Before ivtools, part 3]]  Next: [[Intro to ivtools]]
 <sup>E7</sup> <sub>Levitt T.S., Johnston S.E., Barclay S., Dye J.W., Lawton, D.; Progress Toward An Image Understanding Application Development Environment. Image Understanding Workshop, Proceedings of a Workshop Held at Pittsburgh Pennsylvania; Sep. 1990; Defense Advanced Research Projects Agency, Information Science and Technology Office; p. 115-130. https://pdfs.semanticscholar.org/4748/118590748353fd5e09676807d4f5a3b8c546.pdf</sub>
 
 <sup>E8</sup> <sub>When I left Booz-Allen I had to surrender my corporate American Express card.  A year later this card somehow got used to buy a suit of clothes at a mall in McLean Virginia, and the bill got sent to me.  When I explained to American Express that I was no longer in possession of the card they cancelled the debt.</sub>
+
+<sup>E9</sup> <sub>[John Vlissides](https://wiki.c2.com/?JohnVlissides) would go on to some fame as one of the Gang of Four that wrote the seminal work on [Design Patterns](https://wiki.c2.com/?DesignPatternsBook)</sub>.  Tod Levitt was also in the process of leaving ADS, and in his role as adjunct professor at UCSF doing radiology imaging research at San Francisco VA Hospital, he offered me a stipend to create yet another image display and manipulation environment on top of Unidraw.  I looked at the size of the problem, and the size of the stipend, and declined the offer, returning the check.  But I didn't stay away from Unidraw forever.
