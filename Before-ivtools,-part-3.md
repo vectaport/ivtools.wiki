@@ -10,6 +10,27 @@ Instead I went to the bookstore at the University of Minnesota and found a textb
 
 But it all worked out.  We never quite realized the system for developing real-time imaging algorithms, partially because we ran out of money, and partially because our company disbanded over the next few years, me leaving first when my wife got into the residency program at the University of San Francisco.<sup>D3</sup>. I was paid off my ownership in the company over a few years, but when the money ran out I accepted a final delivery of the source code to the front-end of a compiler I had written back in Minneapolis.  And by then I had a use for it, to add a command (or macro) language to an open-source drawing editor I had started to maintain and extend.  People (never) ask me why I didn't use the other embeddable scripting languages of the 1990's for this purpose, like Tcl or Python.  Then (if they ever did ask) I'd have to just point to my scripting language and say "but this is from the '80s."<sup>D4</sup>
 
+It took a while to fully realize the streaming operators I conceived of back in 1989. The original concept was a stream would be applied to a scalar operator, overdriving it into a vector operation, producing a new stream that could overdrive other operators.  This has worked since the 1990's, but now with ivtools-2.0 these operators can be nested arbitrarily deep.  There are three pre-defined stream operators, show here in order of their precedence (like multiply has higher precedence than addition):
+
+* `..` iterates from its first operand to its second operand, i.e. `0..10` --> `0,1,2,3,4,5,6,7,8,9,10`
+* `**` repeats its first operand by its second operand, i.e.  `0**10` --> `0,0,0,0,0,0,0,0,0,0`
+* `,,` concatenates two streams, i.e. `0..5,,5,,0` --> `0,1,2,3,5,5,4,3,2,1,0`
+
+Some examples of overdriving a scalar operator with a stream:
+
+* `0..10*2` --> `0,2,4,6,8,10,12,14,16,18,20`
+* `0..10%2` --> `0,1,0,1,0,1,0,1,1`
+* `1<<0..10` --> `1,2,4,8,16,32,64,128,256,512,1024`
+
+And finally some examples of nesting streaming operators:
+
+* `0..10**2` --> `0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10`
+* `0..(10**2)` --> `0,1,2,3,4,5,6,7,8,9,10,0,1,2,3,4,5,6,7,8,9,10`
+
+
+
+
+
 Prev: [[Before ivtools, part 2]]  Next: [[Prelude to ivtools]]
 
 <sup>D1</sup> <sub>Later I wrote an SBIR (Small Business Innovation Research Grant) proposal to develop a graph-oriented language that would encapsulate data in objects that I called nouns to be acted on by methods that I called verbs.  Odin was the proposed language name, and the verb/noun concept was similar to what is now called duck-typing -- if it walks like a duck, and quacks like a duck, it's a duck.  </sub>
