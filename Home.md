@@ -5,7 +5,8 @@ This wiki is a repository of stories about ivtools and all the things I've used 
 Scott Johnston, Hayward Wisconsin, 2020
 
 
-Next: [[Way before ivtools]] [[The people of ivtools]]
+Next: [[Way before ivtools]]
+Also: [[The people of ivtools]]
 
 
 
